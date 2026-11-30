@@ -1,0 +1,5 @@
+spawn-sh-at-startup "noctalia"
+spawn-sh-at-startup "kiri"
+spawn-sh-at-startup "oniri --tiling-layout"
+spawn-sh-at-startup "start.sh"
+prefer-no-csd

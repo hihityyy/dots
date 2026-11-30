@@ -1,0 +1,16 @@
+layout {
+    always-center-single-column
+    gaps 8
+    preset-column-widths {
+        proportion 1.0
+        proportion 0.66667
+        proportion 0.5
+        proportion 0.33333
+    }
+    preset-window-heights {
+        proportion 1.0
+        proportion 0.66667
+        proportion 0.5
+        proportion 0.33333
+    }
+}

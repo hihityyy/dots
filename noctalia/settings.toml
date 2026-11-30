@@ -1,0 +1,192 @@
+config_version = 20
+
+[backdrop]
+enabled = true
+
+[bar.default]
+end = [ "keyboard_layout", "tray" ]
+font_weight = 600
+margin_ends = "17%"
+panel_overlap = 0
+position = "bottom"
+radius = 0
+scale = 1.0500000081956387
+shadow = false
+start = [ "workspaces" ]
+
+[brightness]
+enable_ddcutil = true
+
+[control_center]
+hidden_tabs = [ "power", "network", "bluetooth", "weather" ]
+
+    [[control_center.shortcuts]]
+    type = "yocraft/custom-shortcut:shortcut"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "session"
+
+[dock]
+radius = 0
+
+[hooks]
+colors_changed = "sh -c \"hook.sh\""
+
+[lockscreen]
+transition = []
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+background_opacity = 0.9999999776482582
+layer = "overlay"
+
+[osd]
+background_opacity = 0.9499999787658453
+hide_delay_ms = 1000
+offset_x = 8
+orientation = "vertical"
+position = "top_right"
+position_vertical = "top_right"
+scale = 1.300000011920929
+
+    [osd.kinds]
+    keyboard_backlight = false
+    keyboard_layout = false
+    lock_keys = false
+    media_volume = false
+
+[plugin_settings."yocraft/custom-shortcut"]
+icon = "reload"
+label = "Reload Noctalia"
+onclick_cmd = "restart-noctalia.sh"
+
+[plugins]
+enabled = [ "yocraft/custom-shortcut", "alitura/desktop-lyrics" ]
+
+[shell]
+button_borders = false
+card_borders = false
+corner_radius_scale = 0.0
+font_family = "JetBrainsMono NF"
+input_borders = false
+niri_overview_type_to_launch_enabled = true
+password_style = "random"
+popup_borders = false
+settings_show_advanced = false
+
+    [shell.animation]
+    speed = 0.7000000104308128
+
+    [shell.launcher]
+    categories = false
+    layout = "simple"
+    provider_prefix = ">"
+
+    [shell.panel]
+    clipboard_placement = "attached"
+    launcher_placement = "attached"
+
+    [shell.screen_corners]
+    size = 28
+
+    [shell.session]
+    show_shortcuts = false
+
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "niri", "qt" ]
+    community_ids = [
+        "opencode",
+        "pywalfox",
+        "discord",
+        "telegram",
+        "lazyvim",
+        "zed",
+        "steam",
+        "papirus-icons",
+        "fzf",
+        "lazygit",
+        "starship",
+        "tmux",
+        "yazi"
+    ]
+
+[wallpaper]
+directory = "/home/hihity/Pictures/Wallpapers"
+edge_smoothness = 0.2899999935179949
+transition = []
+
+    [wallpaper.default]
+    path = "/home/hihity/Pictures/Wallpapers/red-forest.png"
+
+    [wallpaper.last]
+    path = "/home/hihity/Pictures/Wallpapers/red-forest.png"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/hihity/Pictures/Wallpapers/red-forest.png"
+
+[widget.clock]
+color = "primary"
+font_scale = 1.1500000000000001
+
+[widget.keyboard_layout]
+color = "primary"
+font_scale = 1.1500000000000001
+glyph = ""
+show_glyph = false
+
+[widget.tray]
+color = "primary"
+drawer = true
+drawer_columns = 1
+font_scale = 1.1500000000000001
+scale = 1.1500000000000001
+
+[widget.workspaces]
+font_scale = 1.1500000000000001
+style = "minimal"

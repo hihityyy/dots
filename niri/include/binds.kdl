@@ -1,0 +1,110 @@
+binds {
+    Super+Return           { spawn "kitty"; }
+    Super+W                { spawn "librewolf"; }
+    Super+E                { spawn "kitty" "-e" "yazi"; }
+    Super+Shift+I          { spawn "kitty" "-e" "nvim"; }
+    Super+I                { spawn "zeditor"; }
+    Super+U                { spawn "nautilus"; }
+    Super+X                { screenshot; }
+    Super+Shift+X          { screenshot-screen; }
+
+    Super+Z           { spawn-sh "noctalia msg panel-toggle control-center"; }
+    Super+D           { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Super+Shift+D     { spawn-sh "noctalia msg panel-toggle launcher /"; }
+    Super+R           { spawn-sh "noctalia msg panel-toggle launcher '/rec '"; }
+    Super+Escape      { spawn-sh "noctalia msg panel-toggle session"; }
+    Super+B           { spawn-sh "noctalia msg session lock"; }
+    Super+Shift+B     { spawn-sh "noctalia msg session lock-and-suspend"; }
+    Super+N           { spawn-sh "noctalia msg panel-toggle imjustdoingmypart/niri-animations:docked"; }
+    Super+Shift+N     { spawn-sh "noctalia msg panel-toggle noctalia/notes:panel"; }
+    Super+Comma       { spawn-sh "noctalia msg settings-open"; }
+    Super+Shift+C     { spawn-sh "noctalia msg panel-toggle clipboard"; }
+    Super+P           { spawn-sh "noctalia msg media toggle"; }
+    Super+M           { spawn-sh "noctalia msg mic-mute"; }
+
+    XF86AudioRaiseVolume     { spawn-sh "noctalia msg volume-up 2"; }
+    XF86AudioLowerVolume     { spawn-sh "noctalia msg volume-down 2"; }
+    XF86AudioMute            { spawn-sh "noctalia msg volume-mute"; }
+    Shift+XF86AudioMute      { spawn-sh "noctalia msg mic-mute"; }
+
+    Super+Q           { close-window; }
+    Super+F           { fullscreen-window; }
+    Super+Shift+F     { toggle-windowed-fullscreen; }
+    Super+V           { toggle-window-floating; }
+    Super+Shift+V     { switch-focus-between-floating-and-tiling; }
+    Super+O           { toggle-overview; }
+
+    Super+S           { switch-preset-column-width; }
+    Super+Shift+S     { switch-preset-column-width-back; }
+    Super+A           { switch-preset-window-height; }
+    Super+Shift+A     { switch-preset-window-height-back; }
+    Super+C           { center-column; }
+
+    Super+H     { focus-column-left; }
+    Super+L     { focus-column-right; }
+    Super+J     { focus-window-or-workspace-down; }
+    Super+K     { focus-window-or-workspace-up; }
+
+    Super+Left      { focus-column-left; }
+    Super+Right     { focus-column-right; }
+    Super+Up        { focus-window-or-workspace-up; }
+    Super+Down      { focus-window-or-workspace-down; }
+
+    Super+MouseForward     { focus-window-or-workspace-up; }
+    Super+MouseBack        { focus-window-or-workspace-down; }
+
+    Super+WheelScrollDown          cooldown-ms=150     { focus-column-right; }
+    Super+WheelScrollUp            cooldown-ms=150     { focus-column-left; }
+    Super+Ctrl+WheelScrollDown     cooldown-ms=150     { focus-window-or-workspace-down; }
+    Super+Ctrl+WheelScrollUp       cooldown-ms=150     { focus-window-or-workspace-up; }
+
+    Super+Shift+H     { move-column-left; }
+    Super+Shift+L     { move-column-right; }
+    Super+Shift+J     { move-window-down-or-to-workspace-down; }
+    Super+Shift+K     { move-window-up-or-to-workspace-up; }
+
+    Super+Shift+Left      { move-column-left; }
+    Super+Shift+Right     { move-column-right; }
+    Super+Shift+Up        { move-window-up-or-to-workspace-up; }
+    Super+Shift+Down      { move-window-down-or-to-workspace-down; }
+
+    Super+Shift+WheelScrollUp        cooldown-ms=150     { move-column-left; }
+    Super+Shift+WheelScrollDown      cooldown-ms=150     { move-column-right; }
+    Super+Shift+Ctrl+WheelScrollDown cooldown-ms=150     { move-window-down-or-to-workspace-down; }
+    Super+Shift+Ctrl+WheelScrollUp   cooldown-ms=150     { move-window-up-or-to-workspace-up; }
+
+    Super+Ctrl+H     { consume-or-expel-window-left; }
+    Super+Ctrl+L     { consume-or-expel-window-right; }
+    Super+Ctrl+J     { move-workspace-down; }
+    Super+Ctrl+K     { move-workspace-up; }
+
+    Super+Ctrl+Left      { consume-or-expel-window-left; }
+    Super+Ctrl+Right     { consume-or-expel-window-right; }
+    Super+Ctrl+Up        { move-workspace-up; }
+    Super+Ctrl+Down      { move-workspace-down; }
+
+    Super+Home           { focus-column-first; }
+    Super+End            { focus-column-last; }
+    Super+Shift+Home     { move-column-to-first; }
+    Super+Shift+End      { move-column-to-last; }
+
+    Super+1     { focus-workspace 1; }
+    Super+2     { focus-workspace 2; }
+    Super+3     { focus-workspace 3; }
+    Super+4     { focus-workspace 4; }
+    Super+5     { focus-workspace 5; }
+    Super+6     { focus-workspace 6; }
+    Super+7     { focus-workspace 7; }
+    Super+8     { focus-workspace 8; }
+    Super+9     { focus-workspace 9; }
+
+    Super+Shift+1     { move-window-to-workspace 1; }
+    Super+Shift+2     { move-window-to-workspace 2; }
+    Super+Shift+3     { move-window-to-workspace 3; }
+    Super+Shift+4     { move-window-to-workspace 4; }
+    Super+Shift+5     { move-window-to-workspace 5; }
+    Super+Shift+6     { move-window-to-workspace 6; }
+    Super+Shift+7     { move-window-to-workspace 7; }
+    Super+Shift+8     { move-window-to-workspace 8; }
+    Super+Shift+9     { move-window-to-workspace 9; }
+}

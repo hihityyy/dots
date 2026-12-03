@@ -35,6 +35,12 @@ radius = 0
 [hooks]
 colors_changed = "sh -c \"hook.sh\""
 
+[keybinds]
+down = [ "Down", "Ctrl+j" ]
+left = [ "Left", "Ctrl+h" ]
+right = [ "Right", "Ctrl+l" ]
+up = [ "Up", "Ctrl+k" ]
+
 [lockscreen]
 transition = []
 
@@ -80,10 +86,11 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
 [notification]
 background_opacity = 0.9999999776482582
 layer = "overlay"
+show_progress_bar = false
 
 [osd]
 background_opacity = 0.9499999787658453
-hide_delay_ms = 1000
+hide_delay_ms = 800
 offset_x = 8
 orientation = "vertical"
 position = "top_right"
@@ -113,7 +120,6 @@ input_borders = false
 niri_overview_type_to_launch_enabled = true
 password_style = "random"
 popup_borders = false
-settings_show_advanced = false
 
     [shell.animation]
     speed = 0.7000000104308128
@@ -148,10 +154,10 @@ wallpaper_scheme = "m3-content"
         "lazyvim",
         "zed",
         "steam",
+        "obs",
         "papirus-icons",
         "fzf",
         "lazygit",
-        "starship",
         "tmux",
         "yazi"
     ]
@@ -162,13 +168,13 @@ edge_smoothness = 0.2899999935179949
 transition = []
 
     [wallpaper.default]
-    path = "/home/hihity/Pictures/Wallpapers/red-forest.png"
+    path = "/home/hihity/Pictures/Wallpapers/sunset.png"
 
     [wallpaper.last]
-    path = "/home/hihity/Pictures/Wallpapers/red-forest.png"
+    path = "/home/hihity/Pictures/Wallpapers/sunset.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/hihity/Pictures/Wallpapers/red-forest.png"
+    path = "/home/hihity/Pictures/Wallpapers/sunset.png"
 
 [widget.clock]
 color = "primary"

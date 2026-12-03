@@ -1,9 +1,9 @@
 binds {
     Super+Return           { spawn "kitty"; }
     Super+W                { spawn "librewolf"; }
-    Super+E                { spawn "kitty" "-e" "yazi"; }
-    Super+Shift+I          { spawn "kitty" "-e" "nvim"; }
-    Super+I                { spawn "zeditor"; }
+    Super+E                { spawn "kitty" "-e" "yazi.sh"; }
+    Super+I                { spawn "kitty" "-e" "nvim.sh"; }
+    Super+Shift+I          { spawn "zeditor"; }
     Super+U                { spawn "nautilus"; }
     Super+X                { screenshot; }
     Super+Shift+X          { screenshot-screen; }
@@ -15,8 +15,6 @@ binds {
     Super+Escape      { spawn-sh "noctalia msg panel-toggle session"; }
     Super+B           { spawn-sh "noctalia msg session lock"; }
     Super+Shift+B     { spawn-sh "noctalia msg session lock-and-suspend"; }
-    Super+N           { spawn-sh "noctalia msg panel-toggle imjustdoingmypart/niri-animations:docked"; }
-    Super+Shift+N     { spawn-sh "noctalia msg panel-toggle noctalia/notes:panel"; }
     Super+Comma       { spawn-sh "noctalia msg settings-open"; }
     Super+Shift+C     { spawn-sh "noctalia msg panel-toggle clipboard"; }
     Super+P           { spawn-sh "noctalia msg media toggle"; }

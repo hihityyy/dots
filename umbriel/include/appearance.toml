@@ -1,0 +1,7 @@
+[appearance]
+[appearance.title_bar]
+mode = "off"
+
+[appearance.blur]
+radius = 3
+

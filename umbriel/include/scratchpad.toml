@@ -1,0 +1,17 @@
+[[scratchpad]]
+name = "communication"
+layout.mode = "dwindle"
+hide_when_empty = true
+
+[[window_rule]]
+match.app_id = "^(org.telegram.desktop|vesktop)$"
+default_scratchpad = "communication"
+default_scrolling_extent = 1.0
+default_focused = true
+
+[[scratchpad]]
+name = "monitoring"
+layout.mode = "dwindle"
+hide_when_empty = true
+spawn_when_empty = "kitty -e btop"
+

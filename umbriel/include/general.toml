@@ -1,0 +1,4 @@
+[general]
+autostart = ["noctalia", "start.sh"]
+xwayland = true
+show_cheatsheet = false

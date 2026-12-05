@@ -1,0 +1,25 @@
+[[window_rule]]
+corner_radius = 0
+opacity = 1.0
+border_width = 2
+shadow = false
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
+default_floating = true
+default_floating_size_px = { width = 1080, height = 920 }
+
+[[window_rule]]
+match.app_id = "^(io.github.elyprismlauncher.ElyPrismLauncher|liquidlauncher|dev.zed.Zed|com.obsproject.Studio|losslesscut|org.qbittorrent.qBittorrent|org.gnome.Evince|org.gnome.eog|steam|nwg-look|chromium|libre.*)$"
+default_scrolling_extent = 1.0
+
+[[window_rule]]
+match.app_id = "^(org.gnome.Nautilus|org.localsend.localsend_app|de.haeckerfelix.Fragments|usbimager|dev.noctalia.UmbrielSharePicker)$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.app_id = "^(imv|feh|swappy|mpv)$"
+default_floating = true
+default_scrolling_extent = 0.7
+

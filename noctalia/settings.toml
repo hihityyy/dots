@@ -160,6 +160,8 @@ wallpaper_scheme = "m3-content"
         "obs",
         "papirus-icons",
         "fzf",
+        "glow",
+        "lazygit",
         "tmux",
         "yazi"
     ]

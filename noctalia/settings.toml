@@ -139,25 +139,27 @@ popup_borders = false
     [shell.session]
     show_shortcuts = false
 
+    [shell.shadow]
+    alpha = 0.0
+
 [theme]
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "niri", "qt" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "niri", "qt", "umbriel" ]
     community_ids = [
+        "mylazy",
         "opencode",
         "pywalfox",
         "discord",
         "telegram",
-        "lazyvim",
         "zed",
         "steam",
         "obs",
         "papirus-icons",
         "fzf",
-        "lazygit",
         "tmux",
         "yazi"
     ]
@@ -168,13 +170,13 @@ edge_smoothness = 0.2899999935179949
 transition = []
 
     [wallpaper.default]
-    path = "/home/hihity/Pictures/Wallpapers/sunset.png"
+    path = "/home/hihity/Pictures/Wallpapers/wave-in-circle.png"
 
     [wallpaper.last]
-    path = "/home/hihity/Pictures/Wallpapers/sunset.png"
+    path = "/home/hihity/Pictures/Wallpapers/wave-in-circle.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/hihity/Pictures/Wallpapers/sunset.png"
+    path = "/home/hihity/Pictures/Wallpapers/wave-in-circle.png"
 
 [widget.clock]
 color = "primary"

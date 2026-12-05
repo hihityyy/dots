@@ -7,5 +7,4 @@ cp -r ~/.config/nvim ~/Projects/dots/
 cp -r ~/.config/yazi ~/Projects/dots/
 cp -r ~/.config/fastfetch/ ~/Projects/dots/
 cp ~/.local/state/noctalia/settings.toml ~/Projects/dots/noctalia/
-cp -r ~/.config/tmux/ ~/Projects/dots/
-cp ~/.tmux.conf ~/Projects/dots/tmux/tmux.conf
+cp -r ~/.config/umbriel/ ~/Projects/dots/

@@ -1,10 +1,10 @@
 # dots
 
-Dotfiles for Arch Linux (Wayland).
+Dotfiles for CachyOS (Wayland).
 
 ## Stack
 
-- **Compositor:** niri
+- **Compositor:** umbriel
 - **Shell:** noctalia
 - **Terminal:** kitty
 - **Shell:** fish

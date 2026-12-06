@@ -1,8 +1,15 @@
 [[window_rule]]
 corner_radius = 0
 opacity = 1.0
+blur = true
+blur_optimized = true
+blur_popups = true
 border_width = 2
 shadow = false
+
+[[window_rule]]
+match.is_alone = true
+default_maximize = true
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"

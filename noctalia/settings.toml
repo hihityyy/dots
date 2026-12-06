@@ -1,5 +1,9 @@
 config_version = 20
 
+[audio]
+enable_sounds = false
+enable_volume_sounds = false
+
 [backdrop]
 enabled = true
 
@@ -30,6 +34,8 @@ hidden_tabs = [ "power", "network", "bluetooth", "weather" ]
     type = "session"
 
 [dock]
+background_opacity = 0.9999999776482582
+inactive_opacity = 0.9999999776482582
 radius = 0
 
 [hooks]
@@ -47,7 +53,7 @@ transition = []
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
+widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@WL-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -83,13 +89,42 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
         show_unlock_hint = true
         show_weather = true
 
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 472.0
+    cy = 844.0
+    output = "WL-1"
+    placement_height = 1026.0
+    placement_width = 944.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
 [notification]
 background_opacity = 0.9999999776482582
 layer = "overlay"
 show_progress_bar = false
 
 [osd]
-background_opacity = 0.9499999787658453
+background_opacity = 0.9999999776482582
 hide_delay_ms = 800
 offset_x = 8
 orientation = "vertical"
@@ -101,7 +136,9 @@ scale = 1.300000011920929
     keyboard_backlight = false
     keyboard_layout = false
     lock_keys = false
+    media = false
     media_volume = false
+    privacy = false
 
 [plugin_settings."yocraft/custom-shortcut"]
 icon = "reload"
@@ -136,11 +173,24 @@ popup_borders = false
     [shell.screen_corners]
     size = 28
 
+    [shell.screenshot]
+    append_mode_suffix = false
+    confirm_region = true
+    directory = "/home/hihity/Pictures/Screenshots"
+    filename_pattern = "%Y-%m-%d %H-%M-%S"
+    region_dim_opacity = 0.40999999083578587
+    region_modifier = "ctrl"
+    remember_last_region = true
+
     [shell.session]
     show_shortcuts = false
 
     [shell.shadow]
     alpha = 0.0
+
+    [shell.window_switcher]
+    show_caption = false
+    show_count = false
 
 [theme]
 mode = "dark"
@@ -148,7 +198,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "niri", "qt", "umbriel" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
     community_ids = [
         "mylazy",
         "opencode",
@@ -159,6 +209,7 @@ wallpaper_scheme = "m3-content"
         "steam",
         "obs",
         "papirus-icons",
+        "bat",
         "fzf",
         "glow",
         "lazygit",

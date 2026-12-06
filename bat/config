@@ -1,0 +1,5 @@
+--theme=noctalia
+--style="numbers,changes"
+--italic-text=always
+--no-pager
+--wrap=never

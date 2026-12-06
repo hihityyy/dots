@@ -1,0 +1,6 @@
+[overview]
+titles = false
+close_buttons = false
+zoom = 0.4
+background_blur = true
+shortcut_keys = "12345678"

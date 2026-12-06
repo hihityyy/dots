@@ -5,8 +5,8 @@
 "Mod+I"       = { action = "spawn kitty -e nvim", repeat = false }
 "Mod+Shift+I" = { action = "spawn zeditor", repeat = false }
 "Mod+U"       = { action = "spawn nautilus", repeat = false }
-"Mod+X"       = { action = "spawn noctalia msg screenshot", repeat = false }
-"Mod+Shift+X" = { action = "spawn noctalia msg screenshot-screen", repeat = false }
+"Mod+X"       = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Mod+Shift+X" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 
 "Mod+Z"       = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
 "Mod+D"       = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
@@ -31,6 +31,8 @@
 "Mod+V"       = { action = "window-toggle-floating", repeat = false }
 "Mod+Shift+V" = { action = "window-focus-switch-floating", repeat = false }
 "Mod+O"       = { action = "overview-toggle", repeat = false }
+"Mod+Tab"     = { action = "spawn noctalia msg window-switcher", repeat = false }
+"Alt+Tab"     = { action = "spawn noctalia msg window-switcher", repeat = false }
 
 "Mod+S"       = { action = "window-cycle-primary-extent", repeat = false }
 "Mod+Shift+S" = { action = "window-cycle-primary-extent-back", repeat = false }
@@ -55,10 +57,10 @@
 "Mod+MouseForward" = "window-focus-or-workspace-up"
 "Mod+MouseBack"    = "window-focus-or-workspace-down"
 
-"Mod+WheelDown"      = "window-focus-right"
-"Mod+WheelUp"        = "window-focus-left"
-"Mod+Ctrl+WheelDown" = "window-focus-or-workspace-down"
-"Mod+Ctrl+WheelUp"   = "window-focus-or-workspace-up"
+"Mod+WheelDown"      = { action="window-focus-right", cooldown_ms = 250 }
+"Mod+WheelUp"        = { action="window-focus-left", cooldown_ms = 250 }
+"Mod+Ctrl+WheelDown" = { action="window-focus-or-workspace-down", cooldown_ms = 250 }
+"Mod+Ctrl+WheelUp"   = { action="window-focus-or-workspace-up", cooldown_ms = 250 }
 
 "Mod+Shift+H" = "column-move-left"
 "Mod+Shift+L" = "column-move-right"
@@ -73,18 +75,18 @@
 "Mod+Shift+Up"    = "window-move-or-workspace-up"
 "Mod+Shift+Down"  = "window-move-or-workspace-down"
 
-"Mod+Shift+WheelUp"        = "column-move-left"
-"Mod+Shift+WheelDown"      = "column-move-right"
-"Mod+Shift+Ctrl+WheelDown" = "window-move-or-workspace-down"
-"Mod+Shift+Ctrl+WheelUp"   = "window-move-or-workspace-up"
+"Mod+Shift+WheelUp"        = { action="column-move-left", }
+"Mod+Shift+WheelDown"      = { action="column-move-right", cooldown_ms = 250 }
+"Mod+Shift+Ctrl+WheelDown" = { action="window-move-or-workspace-down", cooldown_ms = 250 }
+"Mod+Shift+Ctrl+WheelUp"   = { action="window-move-or-workspace-up", cooldown_ms = 250 }
 
 "Mod+Ctrl+H" = "window-consume-or-expel-left"
 "Mod+Ctrl+L" = "window-consume-or-expel-right"
 "Mod+Ctrl+J" = "workspace-move-down"
 "Mod+Ctrl+K" = "workspace-move-up"
 
-"Mod+Ctrl+Left"  = "window-consume-left"
-"Mod+Ctrl+Right" = "window-consume-right"
+"Mod+Ctrl+Left"  = "window-consume-or-expel-left"
+"Mod+Ctrl+Right" = "window-consume-or-expel-right"
 "Mod+Ctrl+Up"    = "workspace-move-up"
 "Mod+Ctrl+Down"  = "workspace-move-down"
 

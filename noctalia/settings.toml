@@ -127,7 +127,6 @@ show_progress_bar = false
 background_opacity = 0.9999999776482582
 hide_delay_ms = 800
 offset_x = 8
-orientation = "vertical"
 position = "top_right"
 position_vertical = "top_right"
 scale = 1.300000011920929
@@ -168,7 +167,8 @@ popup_borders = false
 
     [shell.panel]
     clipboard_placement = "attached"
-    launcher_placement = "attached"
+    control_center_placement = "floating"
+    launcher_position = "auto"
 
     [shell.screen_corners]
     size = 28

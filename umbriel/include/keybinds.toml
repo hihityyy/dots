@@ -17,7 +17,7 @@
 "Mod+Shift+B" = { action = "spawn noctalia msg session lock-and-suspend", repeat = false }
 "Mod+Comma"   = { action = "spawn noctalia msg settings-open", repeat = false }
 "Mod+Shift+C" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
-"Mod+P"       = { action = "spawn noctalia msg media toggle", repeat = false }
+"Mod+P"       = { action = "spawn noctalia msg media toggle", repeat = false, allow_when_locked = true }
 "Mod+M"       = { action = "spawn noctalia msg mic-mute", repeat = false }
 
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up 2", allow_when_locked = true }
@@ -36,7 +36,9 @@
 
 "Mod+S"       = { action = "window-cycle-primary-extent", repeat = false }
 "Mod+Shift+S" = { action = "window-cycle-primary-extent-back", repeat = false }
-"Mod+Ctrl+C"       = { action = "column-center", repeat = false }
+"Mod+A"       = { action = "window-cycle-secondary-extent", repeat = false }
+"Mod+Shift+A" = { action = "window-cycle-secondary-extent-back", repeat = false }
+"Mod+Ctrl+C"  = { action = "column-center", repeat = false }
 
 "Mod+C"             = "scratchpad-toggle communication"
 "Ctrl+Shift+Escape" = "scratchpad-toggle monitoring"

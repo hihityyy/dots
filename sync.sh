@@ -1,10 +1,10 @@
 #!/bin/bash
 
-cp -r ~/.config/fish ~/Projects/dots/
-cp -r ~/.config/kitty ~/Projects/dots/
-cp -r ~/.config/nvim ~/Projects/dots/
-cp -r ~/.config/yazi ~/Projects/dots/
-cp -r ~/.config/fastfetch/ ~/Projects/dots/
-cp ~/.local/state/noctalia/settings.toml ~/Projects/dots/noctalia/
-cp -r ~/.config/umbriel/ ~/Projects/dots/
-cp -r ~/.config/bat/ ~/Projects/dots/
+cp -r ~/.config/fish ~/projects/dots/
+cp -r ~/.config/kitty ~/projects/dots/
+cp -r ~/.config/nvim ~/projects/dots/
+cp -r ~/.config/yazi ~/projects/dots/
+cp -r ~/.config/fastfetch/ ~/projects/dots/
+cp ~/.local/state/noctalia/settings.toml ~/projects/dots/noctalia/
+cp -r ~/.config/umbriel/ ~/projects/dots/
+cp -r ~/.config/bat/ ~/projects/dots/

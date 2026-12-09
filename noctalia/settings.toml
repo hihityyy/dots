@@ -8,6 +8,7 @@ enable_volume_sounds = false
 enabled = true
 
 [bar.default]
+capsule_radius = 0
 end = [ "keyboard_layout", "tray" ]
 font_weight = 600
 margin_ends = "17%"
@@ -35,11 +36,12 @@ hidden_tabs = [ "power", "network", "bluetooth", "weather" ]
 
 [dock]
 background_opacity = 0.9999999776482582
+cross_axis_padding = 5
 inactive_opacity = 0.9999999776482582
 radius = 0
 
-[hooks]
-colors_changed = "sh -c \"hook.sh\""
+[hot_corners]
+enabled = true
 
 [keybinds]
 down = [ "Down", "Ctrl+j" ]
@@ -145,7 +147,7 @@ label = "Reload Noctalia"
 onclick_cmd = "restart-noctalia.sh"
 
 [plugins]
-enabled = [ "yocraft/custom-shortcut", "alitura/desktop-lyrics" ]
+enabled = [ "yocraft/custom-shortcut", "oldirtty/color_picker" ]
 
 [shell]
 button_borders = false
@@ -171,12 +173,12 @@ popup_borders = false
     launcher_position = "auto"
 
     [shell.screen_corners]
-    size = 28
+    size = 1
 
     [shell.screenshot]
     append_mode_suffix = false
     confirm_region = true
-    directory = "/home/hihity/Pictures/Screenshots"
+    directory = "/home/hihity/pictures/screenshots"
     filename_pattern = "%Y-%m-%d %H-%M-%S"
     region_dim_opacity = 0.40999999083578587
     region_modifier = "ctrl"
@@ -193,14 +195,18 @@ popup_borders = false
     show_count = false
 
 [theme]
+builtin = "Gruvbox"
+community_palette = "Oxocarbon"
 mode = "dark"
 source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "luciole", "niri", "qt", "umbriel" ]
     community_ids = [
+        "myfzf",
         "mylazy",
+        "myyazi",
         "opencode",
         "pywalfox",
         "discord",
@@ -213,23 +219,22 @@ wallpaper_scheme = "m3-content"
         "fzf",
         "glow",
         "lazygit",
-        "tmux",
-        "yazi"
+        "tmux"
     ]
 
 [wallpaper]
-directory = "/home/hihity/Pictures/Wallpapers"
+directory = "/home/hihity/pictures/wallpapers"
 edge_smoothness = 0.2899999935179949
 transition = []
 
     [wallpaper.default]
-    path = "/home/hihity/Pictures/Wallpapers/wave-in-circle.png"
+    path = "/home/hihity/pictures/wallpapers/wave-in-circle.png"
 
     [wallpaper.last]
-    path = "/home/hihity/Pictures/Wallpapers/wave-in-circle.png"
+    path = "/home/hihity/pictures/wallpapers/wave-in-circle.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/hihity/Pictures/Wallpapers/wave-in-circle.png"
+    path = "/home/hihity/pictures/wallpapers/wave-in-circle.png"
 
 [widget.clock]
 color = "primary"

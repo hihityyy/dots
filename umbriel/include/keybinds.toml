@@ -4,19 +4,19 @@
 "Mod+E"       = { action = "spawn kitty -e yazi", repeat = false }
 "Mod+I"       = { action = "spawn kitty -e nvim", repeat = false }
 "Mod+Shift+I" = { action = "spawn zeditor", repeat = false }
-"Mod+U"       = { action = "spawn nautilus", repeat = false }
+"Mod+U"       = { action = "spawn luciole", repeat = false }
+
 "Mod+X"       = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Mod+Shift+X" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 
 "Mod+Z"       = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
 "Mod+D"       = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
-"Mod+Shift+D" = { action = "spawn noctalia msg panel-toggle launcher /", repeat = false }
-"Mod+R"       = { action = "spawn noctalia msg panel-toggle launcher '/rec '", repeat = false }
+"Mod+Shift+W"  = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
+"Mod+Shift+D" = { action = "spawn noctalia msg panel-toggle launcher '>'", repeat = false }
 "Mod+Escape"  = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+B"       = { action = "spawn noctalia msg session lock", repeat = false }
 "Mod+Shift+B" = { action = "spawn noctalia msg session lock-and-suspend", repeat = false }
 "Mod+Comma"   = { action = "spawn noctalia msg settings-open", repeat = false }
-"Mod+Shift+C" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
 "Mod+P"       = { action = "spawn noctalia msg media toggle", repeat = false, allow_when_locked = true }
 "Mod+M"       = { action = "spawn noctalia msg mic-mute", repeat = false }
 
@@ -25,7 +25,8 @@
 "XF86AudioMute"        = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
 "Shift+XF86AudioMute"  = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
 
-"Mod+Q"       = { action = "window-close", repeat = true }
+"Mod+Q"       = { action = "window-close", repeat = false }
+"Mod+Shift+Q" = { action = "window-kill", repeat = false }
 "Mod+F"       = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
 "Mod+V"       = { action = "window-toggle-floating", repeat = false }
@@ -38,7 +39,7 @@
 "Mod+Shift+S" = { action = "window-cycle-primary-extent-back", repeat = false }
 "Mod+A"       = { action = "window-cycle-secondary-extent", repeat = false }
 "Mod+Shift+A" = { action = "window-cycle-secondary-extent-back", repeat = false }
-"Mod+Ctrl+C"  = { action = "column-center", repeat = false }
+"Mod+Shift+C" = { action = "column-center", repeat = false }
 
 "Mod+C"             = "scratchpad-toggle communication"
 "Ctrl+Shift+Escape" = "scratchpad-toggle monitoring"

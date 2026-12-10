@@ -9,5 +9,4 @@ Dotfiles for CachyOS (Wayland).
 - **Terminal:** kitty
 - **Shell:** fish
 - **Editor:** nvim, zed
-- **File Manager:** yazi
-- **Theme:** noctalia
+- **File Manager:** yazi,luciole

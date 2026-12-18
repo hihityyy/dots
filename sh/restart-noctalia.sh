@@ -1,5 +1,6 @@
 #!/bin/bash
-pkill noctalia
+pkill -9 noctalia
 sleep 0.1
-noctalia
+noctalia &
+sleep 1
 notify-send "Noctalia" "Noctalia successfully restarted"

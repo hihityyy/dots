@@ -23,7 +23,8 @@ start = [ "workspaces" ]
 enable_ddcutil = true
 
 [control_center]
-hidden_tabs = [ "power", "network", "bluetooth", "weather" ]
+hidden_tabs = [ "power", "network", "bluetooth", "notifications" ]
+width = 900
 
     [[control_center.shortcuts]]
     type = "yocraft/custom-shortcut:shortcut"
@@ -34,14 +35,47 @@ hidden_tabs = [ "power", "network", "bluetooth", "weather" ]
     [[control_center.shortcuts]]
     type = "session"
 
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
 [dock]
 background_opacity = 0.9999999776482582
 cross_axis_padding = 5
 inactive_opacity = 0.9999999776482582
 radius = 0
+reserve_space = false
 
 [hot_corners]
 enabled = true
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = false
+    timeout = 660.0
 
 [keybinds]
 down = [ "Down", "Ctrl+j" ]
@@ -50,6 +84,7 @@ right = [ "Right", "Ctrl+l" ]
 up = [ "Up", "Ctrl+k" ]
 
 [lockscreen]
+blurred_desktop = true
 transition = []
 
 [lockscreen_widgets]
@@ -66,7 +101,7 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@WL-1" ]
     box_height = 70.0
     box_width = 400.0
     cx = 960.0
-    cy = 898.0
+    cy = 895.0
     output = "HDMI-A-1"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -75,11 +110,11 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@WL-1" ]
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
+        background_opacity = 1.0
+        background_radius = 0.0
+        center_password_text = true
         input_opacity = 1.0
-        input_radius = 6.0
+        input_radius = 0.0
         layout = "compact"
         show_caps_lock = true
         show_keyboard_layout = true
@@ -88,7 +123,7 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@WL-1" ]
         show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
-        show_unlock_hint = true
+        show_unlock_hint = false
         show_weather = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
@@ -147,17 +182,19 @@ label = "Reload Noctalia"
 onclick_cmd = "restart-noctalia.sh"
 
 [plugins]
-enabled = [ "yocraft/custom-shortcut", "oldirtty/color_picker" ]
+enabled = [ "yocraft/custom-shortcut" ]
 
 [shell]
+app_icon_color = "primary"
 button_borders = false
 card_borders = false
 corner_radius_scale = 0.0
 font_family = "JetBrainsMono NF"
 input_borders = false
 niri_overview_type_to_launch_enabled = true
-password_style = "random"
 popup_borders = false
+popup_shadows = false
+show_close_buttons = false
 
     [shell.animation]
     speed = 0.7000000104308128
@@ -169,8 +206,11 @@ popup_borders = false
 
     [shell.panel]
     clipboard_placement = "attached"
+    clipboard_position = "auto"
     control_center_placement = "floating"
     launcher_position = "auto"
+    polkit_placement = "attached"
+    polkit_position = "auto"
 
     [shell.screen_corners]
     size = 1
@@ -228,13 +268,13 @@ edge_smoothness = 0.2899999935179949
 transition = []
 
     [wallpaper.default]
-    path = "/home/hihity/pictures/wallpapers/wave-in-circle.png"
+    path = "/home/hihity/pictures/wallpapers/forest-at-afternoon.png"
 
     [wallpaper.last]
-    path = "/home/hihity/pictures/wallpapers/wave-in-circle.png"
+    path = "/home/hihity/pictures/wallpapers/forest-at-afternoon.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/hihity/pictures/wallpapers/wave-in-circle.png"
+    path = "/home/hihity/pictures/wallpapers/forest-at-afternoon.png"
 
 [widget.clock]
 color = "primary"

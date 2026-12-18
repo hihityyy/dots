@@ -4,7 +4,7 @@ layout.mode = "dwindle"
 hide_when_empty = true
 
 [[window_rule]]
-match.app_id = "^(org.telegram.desktop|vesktop)$"
+match.app_id = "^(org.telegram.desktop|vesktop|equibop)$"
 default_scratchpad = "communication"
 default_scrolling_extent = 1.0
 default_focused = true

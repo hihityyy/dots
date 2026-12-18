@@ -1,5 +1,4 @@
 #!/bin/bash
 sleep 5
-vesktop --start-minimized &
+equibop -m &
 Telegram -startintray &
-steam -silent &
